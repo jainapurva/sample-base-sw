@@ -9,3 +9,7 @@ telemetry_yaml = yaml.safe_load((root/"configs/system/telemetry.yaml").read_text
 assert camera_json["camera"]["rvc"]["timeout_ms"] == 500
 assert telemetry_yaml["telemetry"]["upload_interval_sec"] == 60
 print("[checks] base-1.0 configs look good")
+# Ensure new keys are present for base-1.1
+camera = camera_json["camera"].get("rvcs") or {}
+assert "hdr" in camera
+print("[checks] base-1.1 config keys OK")

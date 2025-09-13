@@ -1,8 +1,9 @@
 {
   "camera": {
-    "rvc": {
+    "rvcs": {
       "timeout_ms": 500,
-      "exposure": "auto"
+      "exposure": "auto-v2",
+      "hdr": false
     }
   }
 }
